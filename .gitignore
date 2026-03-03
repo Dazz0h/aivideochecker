@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environment
+venv/
+env/
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+final_verification.log
+test_audio_v2.wav
+
+# Model weights (too large for git)
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Reports (generated output)
+*.html
+*.pdf

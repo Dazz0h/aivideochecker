@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multimedia_guard"
+version = "0.1.0"
+description = "Plug-and-play Python library for multimodal AI-generated content detection."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision",
+    "numpy",
+    "opencv-python",
+    "transformers",
+    "pillow",
+    "tqdm",
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "jinja2", # For D3.js template rendering
+    "moviepy", # For audio extraction
+    "streamlit", # For UI interface
+]
+
+[project.optional-dependencies]
+all = [
+    "ipython", # For Jupyter integration
+]
